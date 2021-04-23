@@ -1,3 +1,5 @@
+[Patched fork of `pyvirtualcam`](https://github.com/link00000000/pyvirtualcam)
+
 ## How `pyvirtualcam` simulates a webcan.
 
 `pyvirtualcam` will write frame buffers to a shared memory buffer. All applications that want to consume the virtual camera will read from that shared memory buffer.
